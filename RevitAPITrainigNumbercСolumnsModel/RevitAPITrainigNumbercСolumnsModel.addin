@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Command">
+		<Assembly>"C:\Program Files\RevitAPITrainig\RevitAPITrainigNumbercСolumnsModel.dll"</Assembly>
+		<AddInId>748BE382-8D26-4CD8-95A1-6BAD84943724</AddInId>
+		<FullClassName>RevitAPITrainigNumbercСolumnsModel.Main</FullClassName>
+		<VendorId>ADSK</VendorId>
+		<Text>Количество колонн в модели</Text>
+	</AddIn>
+</RevitAddIns>
